@@ -74,4 +74,4 @@ I learned how a VPC provides an isolated network environment for AWS resources a
 
 ---
 
-*Built as part of my AWS and DevOps learning journey at [ClouderWay Academy](https://clouderway.com).*
+*Built as part of my AWS and DevOps learning journey at ClouderWay Academy*
